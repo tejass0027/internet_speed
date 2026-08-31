@@ -1,0 +1,18 @@
+# PyInstaller build output
+build/
+dist/
+*.spec
+share/InternetSpeed.exe
+
+# Packaged distributable
+*.zip
+
+# Runtime logs
+crash.log
+debug.log
+run.log
+err.log
+
+# Python
+__pycache__/
+*.pyc
